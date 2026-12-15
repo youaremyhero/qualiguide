@@ -34,7 +34,7 @@ test('every reachable answer resolves to a result with resources', () => {
     }
   }
   visit(w.surveyFlow[0].id);
-  assert.equal(results, 102);
+  assert.equal(results, 108);
 });
 test('Singapore dates include the entire closing day and update at midnight', () => {
   const c = load();

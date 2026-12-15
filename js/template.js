@@ -75,8 +75,8 @@ function renderResources(qualification) {
   }
 
   // Conditional
-  if (qualification.standardisedTest === "Yes" && window.conditionalResources?.standardisedTest) {
-    list.appendChild(createResourceItem(window.conditionalResources.standardisedTest));
+  if (qualification.academicTests === "Yes" && window.conditionalResources?.academicTests) {
+    list.appendChild(createResourceItem(window.conditionalResources.academicTests));
   }
   if (qualification.englishRequirement === "Yes" && window.conditionalResources?.englishRequirement) {
     list.appendChild(createResourceItem(window.conditionalResources.englishRequirement));
