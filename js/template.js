@@ -19,7 +19,7 @@ function applicationStatus(timeline, now = new Date()) {
 
 // External links used in login instructions
 const APPLICANT_PORTAL_URL = "https://myaces.nus.edu.sg/applicantPortal/app/login";
-const SINGPASS_URL = "https://portal.singpass.gov.sg/home/ui/support";
+const SINGPASS_URL = "https://www.singpass.gov.sg/help";
 
 /* -------------------------------
    Name/wording helpers
@@ -163,7 +163,7 @@ function getMtlLink(qualification) {
   if (qualification.type === "local") {
     return qualification.mtlUrl || window.uniqueResources?.[qualification.id]?.[0]?.url || null;
   }
-  return "https://nus.edu.sg/oam/admissions/singapore-citizens-sprs-with-international-qualifications";
+  return "https://nus.edu.sg/oam/docs/default-source/admissions/mtl-requirement.pdf";
 }
 
 // SG/PR card (used across types; text tailored below where needed)
